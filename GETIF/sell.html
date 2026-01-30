@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sell Item | GETIF</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0a3d62, #1e90ff);
+        }
+
+        .sell-card {
+            background: white;
+            width: 400px;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+            text-align: center;
+        }
+
+        .sell-card h2 {
+            margin-bottom: 25px;
+            color: #0a3d62;
+        }
+
+        .sell-card input {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .sell-card button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #1e90ff;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .sell-card button:hover {
+            background: #0a3d62;
+        }
+
+        .sell-card p {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        @media (max-width: 450px) {
+            .sell-card {
+                width: 90%;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="sell-card">
+    <h2>Sell Your Item</h2>
+    <input id="name" type="text" placeholder="Item Name">
+    <input id="price" type="number" placeholder="Price (KES)">
+    <input id="image" type="text" placeholder="Image URL">
+    <button onclick="submitItem()">Submit for Approval</button>
+    <p>All items are reviewed by authority before listing.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
